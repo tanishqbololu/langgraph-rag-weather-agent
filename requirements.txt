@@ -1,0 +1,14 @@
+langchain>=0.1.0
+langchain-openai>=0.0.2
+langchain-community>=0.0.10
+langgraph>=0.0.20
+langsmith>=0.0.77,<0.1.0
+qdrant-client>=1.7.0
+streamlit>=1.29.0
+python-dotenv>=1.0.0
+pypdf>=3.17.0
+openai>=1.6.1
+requests>=2.31.0
+pytest>=7.4.3
+pytest-mock>=3.12.0
+
