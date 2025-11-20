@@ -270,7 +270,3 @@ The agent uses a state graph with the following nodes:
 
 This project is created for educational and demonstration purposes.
 
-## Author
-
-AI Engineer Assignment - Weather & PDF AI Pipeline
-
