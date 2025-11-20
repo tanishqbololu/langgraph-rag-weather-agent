@@ -44,7 +44,7 @@ LangGraph Agent (Decision Node)
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/tanishqbololu/langgraph-rag-weather-agent.git
    cd weather_and_pdf
    ```
 
